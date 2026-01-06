@@ -1,0 +1,13 @@
+"Swords"
+{
+	"base"		"base"
+	"title"		"Ragdoll S&Box"
+	"maps"		"^dm_"
+	"category"	"pvp"
+	"menusystem"	"1"
+
+	"settings"
+	{
+		
+	}
+}
